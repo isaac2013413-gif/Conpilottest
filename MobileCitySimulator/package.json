@@ -1,0 +1,18 @@
+{
+  "name": "mobile-city-simulator",
+  "version": "1.0.0",
+  "description": "Um jogo de simulação de cidade para mobile similar a City Skylines",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vite": "^4.5.0",
+    "typescript": "^5.3.0",
+    "@types/node": "^20.0.0"
+  }
+}
